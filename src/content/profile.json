@@ -1,0 +1,166 @@
+{
+  "_ayuda": "Datos personales y textos de presentación. Cada texto tiene 3 idiomas: es, pt, en. Cambia aquí y publica; no hace falta tocar el código.",
+  "name": "Lucas Martins",
+  "fullName": "Lucas Martins de Araújo",
+  "title": "Data Analyst | Business Intelligence Developer | Software Developer",
+  "role": {
+    "es": "Data Analyst & Business Intelligence Developer",
+    "pt": "Data Analyst & Business Intelligence Developer",
+    "en": "Data Analyst & Business Intelligence Developer"
+  },
+  "location": {
+    "es": "Almería, España",
+    "pt": "Almería, Espanha",
+    "en": "Almería, Spain"
+  },
+  "photo": "images/foto.jpg",
+  "photoAlt": {
+    "es": "Retrato profesional de Lucas Martins",
+    "pt": "Retrato profissional de Lucas Martins",
+    "en": "Professional portrait of Lucas Martins"
+  },
+  "tagline": {
+    "es": "Transformo datos en información estratégica y desarrollo soluciones tecnológicas que ayudan a las empresas a tomar mejores decisiones.",
+    "pt": "Transformo dados em informação estratégica e desenvolvo soluções tecnológicas que ajudam as empresas a tomar melhores decisões.",
+    "en": "I turn data into strategic information and build technology solutions that help companies make better decisions."
+  },
+  "heroSummary": {
+    "es": "Analista de datos y BI con experiencia profesional en Focco Distribuidora (Brasil): cuadros de mando en Power BI, SQL, DAX, ETL y automatización de informes.",
+    "pt": "Analista de dados e BI com experiência profissional na Focco Distribuidora (Brasil): dashboards em Power BI, SQL, DAX, ETL e automação de relatórios.",
+    "en": "Data and BI analyst with professional experience at Focco Distribuidora (Brazil): Power BI dashboards, SQL, DAX, ETL and report automation."
+  },
+  "experienceDuration": {
+    "es": "3 años y 9 meses",
+    "pt": "3 anos e 9 meses",
+    "en": "3 years and 9 months"
+  },
+  "mainTech": [
+    "Power BI",
+    "SQL",
+    "DAX",
+    "ETL",
+    "Power Query",
+    "Python",
+    "Claude (IA)"
+  ],
+  "about": {
+    "es": [
+      "Analista de datos y Business Intelligence con experiencia profesional en Focco Distribuidora (Brasil), donde desarrollé cuadros de mando en Power BI para las áreas comercial, logística, finanzas y recursos humanos.",
+      "Trabajo con SQL, Oracle, DAX, ETL y Power Query para convertir datos del ERP en modelos e indicadores (KPI) que apoyan la toma de decisiones, y automatizo informes y procesos con Python, Excel avanzado y VBA.",
+      "Soy graduado en Análisis y Desarrollo de Sistemas (UNIFACS, 2023) y curso Desarrollo de Aplicaciones Web en Almería para ampliar mi perfil hacia el desarrollo de software. Además desarrollo proyectos propios, como DubQIA, una plataforma SaaS de Business Intelligence con inteligencia artificial."
+    ],
+    "pt": [
+      "Analista de dados e Business Intelligence com experiência profissional na Focco Distribuidora (Brasil), onde desenvolvi dashboards em Power BI para as áreas comercial, logística, finanças e recursos humanos.",
+      "Trabalho com SQL, Oracle, DAX, ETL e Power Query para transformar dados do ERP em modelos e indicadores (KPI) que apoiam a tomada de decisão, e automatizo relatórios e processos com Python, Excel avançado e VBA.",
+      "Sou graduado em Análise e Desenvolvimento de Sistemas (UNIFACS, 2023) e estudo Desenvolvimento de Aplicações Web em Almería para ampliar meu perfil em desenvolvimento de software. Também desenvolvo projetos próprios, como o DubQIA, uma plataforma SaaS de Business Intelligence com inteligência artificial."
+    ],
+    "en": [
+      "Data and Business Intelligence analyst with professional experience at Focco Distribuidora (Brazil), where I built Power BI dashboards for the commercial, logistics, finance and human resources areas.",
+      "I work with SQL, Oracle, DAX, ETL and Power Query to turn ERP data into models and KPIs that support decision-making, and I automate reports and processes with Python, advanced Excel and VBA.",
+      "I hold a degree in Systems Analysis and Development (UNIFACS, 2023) and I am studying Web Application Development (DAW) in Almería to broaden my profile towards software development. I also build my own projects, such as DubQIA, a SaaS Business Intelligence platform with artificial intelligence."
+    ]
+  },
+  "aboutHighlights": [
+    {
+      "icon": "grad",
+      "label": {
+        "es": "Titulado en ADS (Brasil)",
+        "pt": "Graduado em ADS (Brasil)",
+        "en": "Systems Analysis degree (Brazil)"
+      }
+    },
+    {
+      "icon": "code",
+      "label": {
+        "es": "Cursando DAW en España",
+        "pt": "Cursando DAW na Espanha",
+        "en": "Studying DAW in Spain"
+      }
+    },
+    {
+      "icon": "chart",
+      "label": {
+        "es": "Experiencia corporativa en BI",
+        "pt": "Experiência corporativa em BI",
+        "en": "Corporate BI experience"
+      }
+    },
+    {
+      "icon": "bolt",
+      "label": {
+        "es": "Automatización de procesos",
+        "pt": "Automação de processos",
+        "en": "Process automation"
+      }
+    },
+    {
+      "icon": "target",
+      "label": {
+        "es": "Indicadores comerciales",
+        "pt": "Indicadores comerciais",
+        "en": "Commercial KPIs"
+      }
+    },
+    {
+      "icon": "bolt",
+      "label": {
+        "es": "Experiencia con IA (Claude)",
+        "pt": "Experiência com IA (Claude)",
+        "en": "Experience with AI (Claude)"
+      }
+    },
+    {
+      "icon": "rocket",
+      "label": {
+        "es": "Proyectos propios (SaaS)",
+        "pt": "Projetos próprios (SaaS)",
+        "en": "Own projects (SaaS)"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "es": "Portugués (Brasil)",
+        "pt": "Português (Brasil)",
+        "en": "Portuguese (Brazil)"
+      },
+      "level": {
+        "es": "Nativo",
+        "pt": "Nativo",
+        "en": "Native"
+      }
+    },
+    {
+      "name": {
+        "es": "Español",
+        "pt": "Espanhol",
+        "en": "Spanish"
+      },
+      "level": {
+        "es": "Intermedio",
+        "pt": "Intermediário",
+        "en": "Intermediate"
+      }
+    },
+    {
+      "name": {
+        "es": "Inglés",
+        "pt": "Inglês",
+        "en": "English"
+      },
+      "level": {
+        "es": "Básico",
+        "pt": "Básico",
+        "en": "Basic"
+      }
+    }
+  ],
+  "cv": {
+    "_ayuda": "Pon la ruta del PDF (dentro de public/) solo en los idiomas que existan. null = el botón no aparece. Ejemplo: \"cv/CV_Lucas_Martins_ES.pdf\"",
+    "es": "cv/CV_Lucas_Martins_ES.pdf",
+    "pt": null,
+    "en": null
+  },
+  "email": "dubiranluucas@gmail.com"
+}

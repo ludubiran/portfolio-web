@@ -1,0 +1,783 @@
+{
+  "_ayuda": "Para añadir un proyecto: copia un bloque de 'projects', cambia 'id' (único, sin espacios) y completa los campos. Imágenes: guárdalas en public/images/ y escribe la ruta relativa (images/mi-proyecto/captura.jpg). 'visible: false' lo oculta. 'order' define la posición. Estados: published | inDevelopment | planned. Categorías: bi, powerbi, saas, automation, web.",
+  "categories": [
+    {
+      "id": "all",
+      "label": {
+        "es": "Todos",
+        "pt": "Todos",
+        "en": "All"
+      }
+    },
+    {
+      "id": "bi",
+      "label": {
+        "es": "Business Intelligence",
+        "pt": "Business Intelligence",
+        "en": "Business Intelligence"
+      }
+    },
+    {
+      "id": "powerbi",
+      "label": {
+        "es": "Power BI",
+        "pt": "Power BI",
+        "en": "Power BI"
+      }
+    },
+    {
+      "id": "saas",
+      "label": {
+        "es": "SaaS",
+        "pt": "SaaS",
+        "en": "SaaS"
+      }
+    },
+    {
+      "id": "automation",
+      "label": {
+        "es": "Automatización",
+        "pt": "Automação",
+        "en": "Automation"
+      }
+    },
+    {
+      "id": "web",
+      "label": {
+        "es": "Desarrollo Web",
+        "pt": "Desenvolvimento Web",
+        "en": "Web Development"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "bi-focco",
+      "order": 2,
+      "visible": true,
+      "featured": false,
+      "status": "published",
+      "categories": [
+        "bi",
+        "powerbi"
+      ],
+      "title": {
+        "es": "Cuadros de mando Power BI · Focco Distribuidora",
+        "pt": "Dashboards Power BI · Focco Distribuidora",
+        "en": "Power BI dashboards · Focco Distribuidora"
+      },
+      "summary": {
+        "es": "Cuatro cuadros de mando de uso corporativo: análisis comercial, flota, impagos y devoluciones, y seguimiento de objetivos.",
+        "pt": "Quatro dashboards de uso corporativo: análise comercial, frota, inadimplência e devoluções, e acompanhamento de metas.",
+        "en": "Four corporate dashboards: commercial analysis, fleet, overdue payments and returns, and goal tracking."
+      },
+      "description": {
+        "es": "Selección de cuadros de mando que desarrollé durante mi experiencia profesional como analista de datos y BI. Todos están construidos con Power BI, modelado de datos, medidas DAX y procesos ETL con Power Query. Las capturas son originales: la interfaz y las cifras están en portugués y no se presentan como resultados atribuibles a mi trabajo.",
+        "pt": "Seleção de dashboards que desenvolvi durante minha experiência profissional como analista de dados e BI. Todos foram construídos com Power BI, modelagem de dados, medidas DAX e processos ETL com Power Query. As capturas são originais: a interface e os valores estão em português e não são apresentados como resultados atribuíveis ao meu trabalho.",
+        "en": "A selection of dashboards I built during my professional experience as a data and BI analyst. All were built with Power BI, data modelling, DAX measures and ETL with Power Query. The screenshots are original: the interface and figures are in Portuguese and are not presented as results attributable to my work."
+      },
+      "privacyNote": {
+        "es": "Por privacidad se han difuminado nombres de personas, clientes, proveedores y matrículas de vehículos. Las cifras y la estructura de los cuadros de mando no se han modificado.",
+        "pt": "Por privacidade, nomes de pessoas, clientes, fornecedores e placas de veículos foram desfocados. Os valores e a estrutura dos dashboards não foram alterados.",
+        "en": "For privacy, names of people, customers, suppliers and vehicle plates have been blurred. Figures and dashboard structure have not been modified."
+      },
+      "tech": [
+        "Power BI",
+        "DAX",
+        "Data modeling",
+        "ETL / Power Query"
+      ],
+      "cover": "images/powerbi/comercial-ventas.jpg",
+      "coverSmall": "images/powerbi/comercial-ventas-sm.jpg",
+      "gallery": [],
+      "dashboards": [
+        {
+          "id": "comercial",
+          "name": {
+            "es": "Análisis comercial comparativo",
+            "pt": "Análise comercial comparativa",
+            "en": "Comparative commercial analysis"
+          },
+          "images": [
+            {
+              "src": "images/powerbi/comercial-ventas.jpg",
+              "small": "images/powerbi/comercial-ventas-sm.jpg",
+              "caption": {
+                "es": "Evolución temporal y comparativa de ventas",
+                "pt": "Evolução temporal e comparativo de vendas",
+                "en": "Sales evolution and year-on-year comparison"
+              }
+            },
+            {
+              "src": "images/powerbi/comercial-territorio.jpg",
+              "small": "images/powerbi/comercial-territorio-sm.jpg",
+              "caption": {
+                "es": "Detalle territorial y cobertura comercial",
+                "pt": "Detalhe territorial e cobertura comercial",
+                "en": "Territorial detail and commercial coverage"
+              }
+            }
+          ],
+          "problem": {
+            "es": "Comparar la evolución de las ventas y explorar diferencias por periodo, ciudad y equipo comercial.",
+            "pt": "Comparar a evolução das vendas e explorar diferenças por período, cidade e equipe comercial.",
+            "en": "Compare sales evolution and explore differences by period, city and sales team."
+          },
+          "indicators": {
+            "es": [
+              "Sell out del mes y tendencia",
+              "Acumulado del año frente al año anterior",
+              "Diferencia (GAP) mensual",
+              "Clientes y cobertura por ciudad"
+            ],
+            "pt": [
+              "Sell out do mês e tendência",
+              "Acumulado do ano contra o ano anterior",
+              "Diferença (GAP) mensal",
+              "Clientes e cobertura por cidade"
+            ],
+            "en": [
+              "Monthly sell-out and trend",
+              "Year-to-date versus previous year",
+              "Monthly gap",
+              "Customers and coverage by city"
+            ]
+          },
+          "features": {
+            "es": [
+              "Comparativas entre periodos y diferencia respecto al objetivo",
+              "Segmentación por supervisor, vendedor, categoría, subcategoría y ciudad",
+              "Lectura territorial mediante mapa"
+            ],
+            "pt": [
+              "Comparativos entre períodos e diferença em relação ao objetivo",
+              "Segmentação por supervisor, vendedor, categoria, subcategoria e cidade",
+              "Leitura territorial por meio de mapa"
+            ],
+            "en": [
+              "Period comparisons and difference against target",
+              "Segmentation by supervisor, salesperson, category, subcategory and city",
+              "Territorial reading through a map"
+            ]
+          },
+          "tech": [
+            "Power BI",
+            "DAX",
+            "Data modeling",
+            "ETL / Power Query"
+          ]
+        },
+        {
+          "id": "flota",
+          "name": {
+            "es": "Flota: consumo y mantenimiento",
+            "pt": "Frota: consumo e manutenção",
+            "en": "Fleet: consumption and maintenance"
+          },
+          "images": [
+            {
+              "src": "images/powerbi/flota-consumo.jpg",
+              "small": "images/powerbi/flota-consumo-sm.jpg",
+              "caption": {
+                "es": "Consumo, eficiencia y coste por vehículo",
+                "pt": "Consumo, eficiência e custo por veículo",
+                "en": "Consumption, efficiency and cost per vehicle"
+              }
+            },
+            {
+              "src": "images/powerbi/flota-mantenimiento.jpg",
+              "small": "images/powerbi/flota-mantenimiento-sm.jpg",
+              "caption": {
+                "es": "Mantenimiento y detalle de gastos",
+                "pt": "Manutenção e detalhe de gastos",
+                "en": "Maintenance and expense detail"
+              }
+            }
+          ],
+          "problem": {
+            "es": "Consultar el consumo de combustible y los costes de mantenimiento desde una misma perspectiva operativa.",
+            "pt": "Consultar o consumo de combustível e os custos de manutenção a partir de uma mesma perspectiva operacional.",
+            "en": "View fuel consumption and maintenance costs from the same operational perspective."
+          },
+          "indicators": {
+            "es": [
+              "Coste total y coste por km",
+              "Litros y km/l",
+              "Coste mensual de mantenimiento",
+              "Peso del mantenimiento sobre la facturación"
+            ],
+            "pt": [
+              "Custo total e custo por km",
+              "Litros e km/l",
+              "Custo mensal de manutenção",
+              "Peso da manutenção sobre o faturamento"
+            ],
+            "en": [
+              "Total cost and cost per km",
+              "Litres and km/l",
+              "Monthly maintenance cost",
+              "Maintenance as a share of revenue"
+            ]
+          },
+          "features": {
+            "es": [
+              "Comparativa por vehículo y marca",
+              "Evolución del gasto por mes",
+              "Detalle por servicio o pieza"
+            ],
+            "pt": [
+              "Comparativo por veículo e marca",
+              "Evolução do gasto por mês",
+              "Detalhe por serviço ou peça"
+            ],
+            "en": [
+              "Comparison by vehicle and brand",
+              "Monthly expense evolution",
+              "Detail by service or part"
+            ]
+          },
+          "tech": [
+            "Power BI",
+            "DAX",
+            "Data modeling",
+            "ETL / Power Query"
+          ]
+        },
+        {
+          "id": "impagos",
+          "name": {
+            "es": "Impagos y devoluciones",
+            "pt": "Inadimplência e devoluções",
+            "en": "Overdue payments and returns"
+          },
+          "images": [
+            {
+              "src": "images/powerbi/impagos-resumen.jpg",
+              "small": "images/powerbi/impagos-resumen-sm.jpg",
+              "caption": {
+                "es": "Saldos pendientes y distribución (datos identificativos difuminados)",
+                "pt": "Saldos pendentes e distribuição (dados identificáveis desfocados)",
+                "en": "Outstanding balances and distribution (identifying data blurred)"
+              }
+            },
+            {
+              "src": "images/powerbi/devoluciones-resumen.jpg",
+              "small": "images/powerbi/devoluciones-resumen-sm.jpg",
+              "caption": {
+                "es": "Importes y motivos de devoluciones (datos identificativos difuminados)",
+                "pt": "Valores e motivos de devoluções (dados identificáveis desfocados)",
+                "en": "Return amounts and reasons (identifying data blurred)"
+              }
+            }
+          ],
+          "problem": {
+            "es": "Visualizar saldos pendientes y devoluciones para facilitar el seguimiento financiero y comercial.",
+            "pt": "Visualizar saldos pendentes e devoluções para facilitar o acompanhamento financeiro e comercial.",
+            "en": "Visualise outstanding balances and returns to support financial and commercial follow-up."
+          },
+          "indicators": {
+            "es": [
+              "Valor de los títulos, intereses y multas",
+              "% de facturación frente a impago",
+              "Importe devuelto y % sobre lo facturado",
+              "Devoluciones por motivo"
+            ],
+            "pt": [
+              "Valor dos títulos, juros e multas",
+              "% do faturamento contra inadimplência",
+              "Valor devolvido e % sobre o faturado",
+              "Devoluções por motivo"
+            ],
+            "en": [
+              "Invoice value, interest and fines",
+              "Overdue share of revenue",
+              "Returned amount and % of invoiced",
+              "Returns by reason"
+            ]
+          },
+          "features": {
+            "es": [
+              "Desglose por cliente, supervisor, vendedor y ciudad",
+              "Vista de devoluciones con sus motivos",
+              "Filtros por periodo, proveedor y categoría"
+            ],
+            "pt": [
+              "Detalhamento por cliente, supervisor, vendedor e cidade",
+              "Visão de devoluções com seus motivos",
+              "Filtros por período, fornecedor e categoria"
+            ],
+            "en": [
+              "Breakdown by customer, supervisor, salesperson and city",
+              "Returns view with their reasons",
+              "Filters by period, supplier and category"
+            ]
+          },
+          "tech": [
+            "Power BI",
+            "DAX",
+            "Data modeling",
+            "ETL / Power Query"
+          ]
+        },
+        {
+          "id": "objetivos",
+          "name": {
+            "es": "Seguimiento de objetivos comerciales",
+            "pt": "Acompanhamento de metas comerciais",
+            "en": "Commercial goal tracking"
+          },
+          "images": [
+            {
+              "src": "images/powerbi/objetivos-seguimiento.jpg",
+              "small": "images/powerbi/objetivos-seguimiento-sm.jpg",
+              "caption": {
+                "es": "Objetivo frente a venta realizada por niveles (nombres difuminados)",
+                "pt": "Meta contra venda realizada por níveis (nomes desfocados)",
+                "en": "Target versus actual sales by level (names blurred)"
+              }
+            }
+          ],
+          "problem": {
+            "es": "Contrastar los objetivos con las ventas realizadas y consultar el desempeño desde distintos niveles de detalle.",
+            "pt": "Contrastar as metas com as vendas realizadas e consultar o desempenho em diferentes níveis de detalhe.",
+            "en": "Compare targets with actual sales and review performance at different levels of detail."
+          },
+          "indicators": {
+            "es": [
+              "Sell out, cobertura de clientes y ticket medio",
+              "Número de pedidos",
+              "Real frente a objetivo",
+              "Real frente al año anterior"
+            ],
+            "pt": [
+              "Sell out, cobertura de clientes e ticket médio",
+              "Quantidade de pedidos",
+              "Real contra meta",
+              "Real contra o ano anterior"
+            ],
+            "en": [
+              "Sell-out, customer coverage and average ticket",
+              "Number of orders",
+              "Actual versus target",
+              "Actual versus previous year"
+            ]
+          },
+          "features": {
+            "es": [
+              "Análisis por supervisor, vendedor, ciudad y proveedor",
+              "Lectura diaria, semanal y mensual",
+              "Filtros por posición, ramo, categoría y proveedor"
+            ],
+            "pt": [
+              "Análise por supervisor, vendedor, cidade e fornecedor",
+              "Leitura diária, semanal e mensal",
+              "Filtros por posição, ramo, categoria e fornecedor"
+            ],
+            "en": [
+              "Analysis by supervisor, salesperson, city and supplier",
+              "Daily, weekly and monthly reading",
+              "Filters by position, branch, category and supplier"
+            ]
+          },
+          "tech": [
+            "Power BI",
+            "DAX",
+            "Data modeling",
+            "ETL / Power Query"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "dubqia",
+      "order": 1,
+      "visible": true,
+      "featured": true,
+      "status": "published",
+      "categories": [
+        "saas",
+        "bi",
+        "automation"
+      ],
+      "title": {
+        "es": "DubQIA · Business Intelligence con Inteligencia Artificial",
+        "pt": "DubQIA · Business Intelligence com Inteligência Artificial",
+        "en": "DubQIA · Business Intelligence with Artificial Intelligence"
+      },
+      "summary": {
+        "es": "Plataforma SaaS propia que centraliza indicadores comerciales, los compara con el año anterior y responde preguntas sobre los datos con IA.",
+        "pt": "Plataforma SaaS própria que centraliza indicadores comerciais, compara com o ano anterior e responde perguntas sobre os dados com IA.",
+        "en": "My own SaaS platform that centralises commercial indicators, compares them with the previous year and answers questions about the data with AI."
+      },
+      "description": {
+        "es": "DubQIA es un portal de análisis comercial que se conecta al ERP de la empresa (solo lectura), organiza pedidos, clientes, productos e inventario en paneles comparativos y responde preguntas mediante un asistente de IA. El perfil principal es el de distribuidoras, con un piloto real en operación. Las capturas de este portafolio proceden de la demostración con datos totalmente ficticios (Distribuidora Horizonte).",
+        "pt": "O DubQIA é um portal de análises comerciais que se conecta ao ERP da empresa (somente leitura), organiza pedidos, clientes, produtos e estoque em painéis comparativos e responde perguntas por meio de um assistente de IA. O perfil principal é o de distribuidoras, com um piloto real em operação. As capturas deste portfólio vêm da demonstração com dados totalmente fictícios (Distribuidora Horizonte).",
+        "en": "DubQIA is a commercial analytics portal that connects to the company's ERP (read-only), organises orders, customers, products and inventory into comparative dashboards and answers questions through an AI assistant. The main profile is distributors, with a real pilot in operation. The screenshots in this portfolio come from the demo with entirely fictitious data (Distribuidora Horizonte)."
+      },
+      "privacyNote": {
+        "es": "Todas las capturas usan la demostración con datos ficticios. La interfaz del sistema está en portugués. No se muestran datos de clientes reales, credenciales ni detalles de infraestructura.",
+        "pt": "Todas as capturas usam a demonstração com dados fictícios. A interface do sistema está em português. Não são exibidos dados de clientes reais, credenciais nem detalhes de infraestrutura.",
+        "en": "All screenshots use the demo with fictitious data. The system interface is in Portuguese. No real customer data, credentials or infrastructure details are shown."
+      },
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "Oracle Cloud",
+        "Gemini"
+      ],
+      "cover": "images/dubqia/visao-geral.jpg",
+      "coverSmall": "images/dubqia/visao-geral-sm.jpg",
+      "implemented": {
+        "es": [
+          "Integración de solo lectura con el ERP",
+          "Paneles: visión general, análisis temporal, productos y curva ABC, inventario, clientes, mapa de ventas, proveedores y metas",
+          "Comparación estándar con el mismo mes del año anterior",
+          "Asistente de IA: análisis local en el servidor y Gemini opcional",
+          "Informes en PDF por e-mail programados",
+          "Prospección de clientes con la base pública del CNPJ",
+          "Panel administrativo y acceso temporal de demostración",
+          "Aislamiento de datos por empresa, Docker y despliegue en Oracle Cloud"
+        ],
+        "pt": [
+          "Integração somente leitura com o ERP",
+          "Painéis: visão geral, análise temporal, produtos e curva ABC, estoque, clientes, mapa de vendas, fornecedores e metas",
+          "Comparação padrão com o mesmo mês do ano anterior",
+          "Assistente de IA: análise local no servidor e Gemini opcional",
+          "Relatórios em PDF por e-mail agendados",
+          "Prospecção de clientes com a base pública do CNPJ",
+          "Painel administrativo e acesso temporário de demonstração",
+          "Isolamento de dados por empresa, Docker e implantação na Oracle Cloud"
+        ],
+        "en": [
+          "Read-only integration with the ERP",
+          "Dashboards: overview, time analysis, products and ABC curve, inventory, customers, sales map, suppliers and goals",
+          "Standard comparison with the same month of the previous year",
+          "AI assistant: local analysis on the server and optional Gemini",
+          "Scheduled PDF reports by email",
+          "Customer prospecting with the public CNPJ database",
+          "Administration panel and temporary demo access",
+          "Per-company data isolation, Docker and deployment on Oracle Cloud"
+        ]
+      },
+      "planned": {
+        "es": [
+          "Perfil para supermercados y bodegas (en desarrollo)",
+          "Perfiles para salud, clínicas, farmacias y tiendas (planificados)"
+        ],
+        "pt": [
+          "Perfil para mercados e adegas (em desenvolvimento)",
+          "Perfis para saúde, clínicas, farmácias e lojas (planejados)"
+        ],
+        "en": [
+          "Profile for supermarkets and wine shops (in development)",
+          "Profiles for health, clinics, pharmacies and shops (planned)"
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/dubqia/visao-geral.jpg",
+          "small": "images/dubqia/visao-geral-sm.jpg",
+          "caption": {
+            "es": "Visión general: realizado, tendencia de cierre y meta del mes",
+            "pt": "Visão geral: realizado, tendência de fechamento e meta do mês",
+            "en": "Overview: actuals, closing trend and monthly goal"
+          }
+        },
+        {
+          "src": "images/dubqia/dub-ia.jpg",
+          "small": "images/dubqia/dub-ia-sm.jpg",
+          "caption": {
+            "es": "Dub, asistente de IA: responde sobre los datos con indicadores y gráficos",
+            "pt": "Dub, assistente de IA: responde sobre os dados com indicadores e gráficos",
+            "en": "Dub, the AI assistant: answers questions about the data with indicators and charts"
+          }
+        },
+        {
+          "src": "images/dubqia/analise-temporal.jpg",
+          "small": "images/dubqia/analise-temporal-sm.jpg",
+          "caption": {
+            "es": "Análisis temporal: año actual frente al anterior, mes a mes",
+            "pt": "Análise temporal: ano atual contra o anterior, mês a mês",
+            "en": "Time analysis: current year versus previous year, month by month"
+          }
+        },
+        {
+          "src": "images/dubqia/curva-abc.jpg",
+          "small": "images/dubqia/curva-abc-sm.jpg",
+          "caption": {
+            "es": "Productos y curva ABC",
+            "pt": "Produtos e curva ABC",
+            "en": "Products and ABC curve"
+          }
+        },
+        {
+          "src": "images/dubqia/estoque.jpg",
+          "small": "images/dubqia/estoque-sm.jpg",
+          "caption": {
+            "es": "Inventario: cobertura en días de venta y qué reponer primero",
+            "pt": "Estoque: cobertura em dias de venda e o que repor primeiro",
+            "en": "Inventory: days-of-sales coverage and what to restock first"
+          }
+        },
+        {
+          "src": "images/dubqia/monitor.jpg",
+          "small": "images/dubqia/monitor-sm.jpg",
+          "caption": {
+            "es": "Monitor en vivo: venta del día y pedidos por estado",
+            "pt": "Monitor ao vivo: venda do dia e pedidos por situação",
+            "en": "Live monitor: daily sales and orders by status"
+          }
+        },
+        {
+          "src": "images/dubqia/fornecedores.jpg",
+          "small": "images/dubqia/fornecedores-sm.jpg",
+          "caption": {
+            "es": "Proveedores y compras: recomendación de compra",
+            "pt": "Fornecedores e compras: recomendação de compra",
+            "en": "Suppliers and purchasing: purchase recommendation"
+          }
+        },
+        {
+          "src": "images/dubqia/mapa-vendas.jpg",
+          "small": "images/dubqia/mapa-vendas-sm.jpg",
+          "caption": {
+            "es": "Mapa de ventas por municipio",
+            "pt": "Mapa de vendas por município",
+            "en": "Sales map by municipality"
+          }
+        },
+        {
+          "src": "images/dubqia/clientes.jpg",
+          "small": "images/dubqia/clientes-sm.jpg",
+          "caption": {
+            "es": "Clientes: perdidos, nuevos y recuperados",
+            "pt": "Clientes: perdidos, novos e recuperados",
+            "en": "Customers: lost, new and recovered"
+          }
+        },
+        {
+          "src": "images/dubqia/meta-realizado.jpg",
+          "small": "images/dubqia/meta-realizado-sm.jpg",
+          "caption": {
+            "es": "Meta frente a realizado durante el mes",
+            "pt": "Meta contra realizado durante o mês",
+            "en": "Goal versus actuals during the month"
+          }
+        },
+        {
+          "src": "images/dubqia/grafico-meta-acumulada.jpg",
+          "small": "images/dubqia/grafico-meta-acumulada-sm.jpg",
+          "caption": {
+            "es": "Meta acumulada frente a realizado",
+            "pt": "Meta acumulada contra realizado",
+            "en": "Cumulative goal versus actuals"
+          }
+        },
+        {
+          "src": "images/dubqia/grafico-meta-diaria.jpg",
+          "small": "images/dubqia/grafico-meta-diaria-sm.jpg",
+          "caption": {
+            "es": "Meta diaria recalculada con el saldo del día",
+            "pt": "Meta diária recalculada com o saldo do dia",
+            "en": "Daily goal recalculated with the day's remaining balance"
+          }
+        },
+        {
+          "src": "images/dubqia/cadastro-metas.jpg",
+          "small": "images/dubqia/cadastro-metas-sm.jpg",
+          "caption": {
+            "es": "Registro de metas con verificación entre niveles",
+            "pt": "Cadastro de metas com conferência entre níveis",
+            "en": "Goal setup with cross-level checks"
+          }
+        },
+        {
+          "src": "images/dubqia/relatorio-email.jpg",
+          "small": "images/dubqia/relatorio-email-sm.jpg",
+          "caption": {
+            "es": "Informe por e-mail programado, con vista previa del PDF",
+            "pt": "Relatório por e-mail agendado, com prévia do PDF",
+            "en": "Scheduled email report with PDF preview"
+          }
+        },
+        {
+          "src": "images/dubqia/prospeccao.jpg",
+          "small": "images/dubqia/prospeccao-sm.jpg",
+          "caption": {
+            "es": "Prospección de clientes (captura con datos sintéticos)",
+            "pt": "Prospecção de clientes (captura com dados sintéticos)",
+            "en": "Customer prospecting (screenshot with synthetic data)"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": {
+            "es": "Visitar DubQIA",
+            "pt": "Visitar o DubQIA",
+            "en": "Visit DubQIA"
+          },
+          "url": "https://dubqia.com.br"
+        }
+      ]
+    },
+    {
+      "id": "robo-cobranca",
+      "order": 3,
+      "visible": true,
+      "featured": false,
+      "status": "published",
+      "categories": [
+        "automation",
+        "saas"
+      ],
+      "title": {
+        "es": "DubQIA · Robot de Cobranza",
+        "pt": "DubQIA · Robô de Cobrança",
+        "en": "DubQIA · Collections Robot"
+      },
+      "summary": {
+        "es": "Automatización de cobros integrada con WhatsApp: envía mensajes predefinidos de forma automática antes y después del vencimiento.",
+        "pt": "Automação de cobranças integrada ao WhatsApp: envia mensagens pré-estabelecidas automaticamente antes e depois do vencimento.",
+        "en": "Payment-collection automation integrated with WhatsApp: it automatically sends pre-defined messages before and after the due date."
+      },
+      "description": {
+        "es": "Módulo de automatización de DubQIA pensado para pequeños negocios con mensualidades. Está integrado con WhatsApp y envía mensajes predefinidos de forma automática según reglas configurables: recordatorio antes del vencimiento, aviso el día del vencimiento y un último aviso al día siguiente. Los envíos respetan una ventana horaria y los hermanos con el mismo responsable reciben un único mensaje. La captura corresponde a la demostración con datos ficticios (academia «Banca Elo»).",
+        "pt": "Módulo de automação do DubQIA pensado para pequenos negócios com mensalidades. É integrado ao WhatsApp e envia mensagens pré-estabelecidas automaticamente, conforme regras configuráveis: lembrete antes do vencimento, aviso no dia do vencimento e um último aviso no dia seguinte. Os envios respeitam uma janela de horário e irmãos com o mesmo responsável recebem uma única mensagem. A captura é da demonstração com dados fictícios (banca «Banca Elo»).",
+        "en": "Automation module of DubQIA designed for small businesses with monthly fees. It is integrated with WhatsApp and automatically sends pre-defined messages according to configurable rules: a reminder before the due date, a notice on the due date and a final notice the day after. Sends respect a time window, and siblings with the same guardian receive a single message. The screenshot is from the demo with fictitious data (the «Banca Elo» tutoring centre)."
+      },
+      "privacyNote": {
+        "es": "Captura de la demostración con datos ficticios. Según la política de WhatsApp, cada plantilla de mensaje debe ser aprobada por Meta antes del primer envío.",
+        "pt": "Captura da demonstração com dados fictícios. Pela política do WhatsApp, cada modelo de mensagem precisa ser aprovado pela Meta antes do primeiro envio.",
+        "en": "Screenshot from the demo with fictitious data. Under WhatsApp policy, each message template must be approved by Meta before the first send."
+      },
+      "tech": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "WhatsApp"
+      ],
+      "cover": "images/robo-cobranca/automacoes.jpg",
+      "coverSmall": "images/robo-cobranca/automacoes-sm.jpg",
+      "implemented": {
+        "es": [
+          "Reglas de envío configurables (1 día antes, día del vencimiento y día siguiente)",
+          "Modelos de mensaje predefinidos y editables",
+          "Integración con WhatsApp y envío automático de mensajes",
+          "Ventana horaria de envío (08:00 a 20:00) y multa por retraso configurable",
+          "Un único aviso para hermanos con el mismo responsable"
+        ],
+        "pt": [
+          "Regras de envio configuráveis (1 dia antes, dia do vencimento e dia seguinte)",
+          "Modelos de mensagem pré-estabelecidos e editáveis",
+          "Integração com o WhatsApp e envio automático das mensagens",
+          "Janela de envio (08:00 às 20:00) e multa por atraso configurável",
+          "Um único aviso para irmãos com o mesmo responsável"
+        ],
+        "en": [
+          "Configurable sending rules (1 day before, on the due date and the day after)",
+          "Pre-defined, editable message templates",
+          "WhatsApp integration with automatic message sending",
+          "Sending window (08:00 to 20:00) and configurable late fee",
+          "A single notice for siblings sharing the same guardian"
+        ]
+      },
+      "gallery": [
+        {
+          "src": "images/robo-cobranca/automacoes.jpg",
+          "small": "images/robo-cobranca/automacoes-sm.jpg",
+          "caption": {
+            "es": "Reglas de envío, modelos de mensaje y configuración (demostración con datos ficticios)",
+            "pt": "Regras de envio, modelos de mensagem e configurações (demonstração com dados fictícios)",
+            "en": "Sending rules, message templates and settings (demo with fictitious data)"
+          }
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "dubqia-bancas",
+      "order": 4,
+      "visible": false,
+      "featured": false,
+      "status": "inDevelopment",
+      "categories": [
+        "saas",
+        "automation"
+      ],
+      "title": {
+        "es": "DubQIA · Gestión de Bancas",
+        "pt": "DubQIA · Gestão de Bancas",
+        "en": "DubQIA · Tutoring Business Management"
+      },
+      "summary": {
+        "es": "Sistema para pequeñas empresas de clases particulares: alumnos, responsables, mensualidades y cobros.",
+        "pt": "Sistema para pequenas empresas de aulas particulares: alunos, responsáveis, mensalidades e cobranças.",
+        "en": "A system for small tutoring businesses: students, guardians, monthly fees and collections."
+      },
+      "description": {
+        "es": "Proyecto pensado para una pequeña empresa de clases particulares. Está en desarrollo: los recursos de abajo describen el alcance previsto y no deben interpretarse como funcionalidades ya disponibles.",
+        "pt": "Projeto pensado para uma pequena empresa de aulas particulares. Está em desenvolvimento: os recursos abaixo descrevem o escopo previsto e não devem ser interpretados como funcionalidades já disponíveis.",
+        "en": "A project designed for a small tutoring business. It is under development: the items below describe the intended scope and should not be read as features that are already available."
+      },
+      "tech": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Next.js",
+        "React",
+        "TypeScript"
+      ],
+      "cover": "",
+      "coverSmall": "",
+      "placeholderNote": {
+        "es": "Capturas reales pendientes. Añádelas en public/images/dubqia-bancas/ y enlázalas en 'gallery'.",
+        "pt": "Capturas reais pendentes. Adicione-as em public/images/dubqia-bancas/ e vincule-as em 'gallery'.",
+        "en": "Real screenshots pending. Add them under public/images/dubqia-bancas/ and list them in 'gallery'."
+      },
+      "planned": {
+        "es": [
+          "Registro de alumnos y de responsables",
+          "Gestión de planes y mensualidades",
+          "Organización de hermanos por responsable",
+          "Control de vencimientos y seguimiento de pagos",
+          "Gestión de morosidad",
+          "Mensajes y cobros por WhatsApp",
+          "Historial mensual",
+          "Control administrativo"
+        ],
+        "pt": [
+          "Cadastro de alunos e de responsáveis",
+          "Gestão de planos e mensalidades",
+          "Organização de irmãos por responsável",
+          "Controle de vencimentos e acompanhamento de pagamentos",
+          "Gestão de inadimplência",
+          "Mensagens e cobranças por WhatsApp",
+          "Histórico mensal",
+          "Controle administrativo"
+        ],
+        "en": [
+          "Student and guardian records",
+          "Plan and monthly fee management",
+          "Siblings grouped by guardian",
+          "Due-date control and payment tracking",
+          "Overdue management",
+          "WhatsApp messages and collections",
+          "Monthly history",
+          "Administrative control"
+        ]
+      },
+      "gallery": [],
+      "links": []
+    }
+  ]
+}

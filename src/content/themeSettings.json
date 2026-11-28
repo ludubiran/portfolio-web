@@ -1,0 +1,17 @@
+{
+  "_ayuda": "Temas y colores de acento disponibles. 'defaultTheme' y 'defaultAccent' se usan en la primera visita; después se guarda la elección del visitante en su navegador.",
+  "defaultTheme": "github-dark",
+  "defaultAccent": "blue",
+  "defaultLanguage": "es",
+  "themes": [
+    { "id": "github-dark", "label": { "es": "Dark GitHub", "pt": "Dark GitHub", "en": "GitHub Dark" } },
+    { "id": "blue-dark", "label": { "es": "Dark Blue", "pt": "Dark Blue", "en": "Dark Blue" } },
+    { "id": "light", "label": { "es": "Claro", "pt": "Claro", "en": "Light" } }
+  ],
+  "accents": [
+    { "id": "blue", "dark": "#2F81F7", "light": "#0969DA", "label": { "es": "Azul", "pt": "Azul", "en": "Blue" } },
+    { "id": "green", "dark": "#3FB950", "light": "#1A7F37", "label": { "es": "Verde", "pt": "Verde", "en": "Green" } },
+    { "id": "violet", "dark": "#A371F7", "light": "#8250DF", "label": { "es": "Violeta", "pt": "Violeta", "en": "Violet" } },
+    { "id": "orange", "dark": "#F0883E", "light": "#BC4C00", "label": { "es": "Naranja", "pt": "Laranja", "en": "Orange" } }
+  ]
+}

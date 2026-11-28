@@ -1,0 +1,57 @@
+{
+  "_ayuda": "status: 'professional' = usado profesionalmente · 'learning' = en estudio actualmente. No hay barras de porcentaje a propósito.",
+  "categories": [
+    {
+      "id": "bi",
+      "icon": "chart",
+      "title": { "es": "Business Intelligence", "pt": "Business Intelligence", "en": "Business Intelligence" },
+      "items": [
+        { "name": "Power BI", "status": "professional" },
+        { "name": "DAX", "status": "professional" },
+        { "name": "Data Visualization", "status": "professional" },
+        { "name": "Business Intelligence", "status": "professional" },
+        { "name": "KPI", "status": "professional" },
+        { "name": "Data Modeling", "status": "professional" }
+      ]
+    },
+    {
+      "id": "data",
+      "icon": "db",
+      "title": { "es": "Datos y bases de datos", "pt": "Dados e bancos de dados", "en": "Data & databases" },
+      "items": [
+        { "name": "SQL", "status": "professional" },
+        { "name": "Oracle Database", "status": "professional" },
+        { "name": "ETL", "status": "professional" },
+        { "name": "Power Query", "status": "professional" },
+        { "name": { "es": "Análisis de datos", "pt": "Análise de dados", "en": "Data analysis" }, "status": "professional" },
+        { "name": "ERP WinThor", "status": "professional" }
+      ]
+    },
+    {
+      "id": "automation",
+      "icon": "bolt",
+      "title": { "es": "Automatización", "pt": "Automação", "en": "Automation" },
+      "items": [
+        { "name": "Python", "status": "professional" },
+        { "name": "Microsoft Excel", "status": "professional" },
+        { "name": "VBA", "status": "professional" },
+        { "name": { "es": "Automatización de procesos", "pt": "Automação de processos", "en": "Process automation" }, "status": "professional" },
+        { "name": { "es": "Integraciones entre sistemas", "pt": "Integrações entre sistemas", "en": "System integrations" }, "status": "professional" },
+        { "name": "ChatGPT · Claude · Gemini", "status": "professional" }
+      ]
+    },
+    {
+      "id": "dev",
+      "icon": "code",
+      "title": { "es": "Desarrollo", "pt": "Desenvolvimento", "en": "Development" },
+      "items": [
+        { "name": "HTML", "status": "learning" },
+        { "name": "CSS", "status": "learning" },
+        { "name": "JavaScript", "status": "learning" },
+        { "name": "Java", "status": "learning" },
+        { "name": { "es": "Desarrollo web", "pt": "Desenvolvimento web", "en": "Web development" }, "status": "learning" },
+        { "name": "TypeScript · React · FastAPI · PostgreSQL", "status": "ownProject" }
+      ]
+    }
+  ]
+}

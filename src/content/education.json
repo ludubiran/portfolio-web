@@ -1,0 +1,48 @@
+{
+  "_ayuda": "'items' son estudios reales (terminados o en curso). 'future' está preparado para cursos, certificaciones o un posible máster: se muestra SOLO con visible=true y siempre como 'planificado', nunca como título obtenido.",
+  "items": [
+    {
+      "id": "daw",
+      "visible": true,
+      "status": "inProgress",
+      "period": { "es": "2026 – 2028 (previsto)", "pt": "2026 – 2028 (previsto)", "en": "2026 – 2028 (expected)" },
+      "title": {
+        "es": "Desarrollo de Aplicaciones Web (DAW)",
+        "pt": "Desenvolvimento de Aplicações Web (DAW)",
+        "en": "Web Application Development (DAW)"
+      },
+      "institution": { "es": "IES Al-Ándalus · Almería, España", "pt": "IES Al-Ándalus · Almería, Espanha", "en": "IES Al-Ándalus · Almería, Spain" },
+      "description": {
+        "es": "Formación Profesional de Grado Superior en curso: programación orientada a objetos, desarrollo frontend y backend, HTML, CSS, XML y diseño de interfaces.",
+        "pt": "Formação Profissional de Grau Superior em andamento: programação orientada a objetos, desenvolvimento frontend e backend, HTML, CSS, XML e design de interfaces.",
+        "en": "Higher Vocational Training in progress: object-oriented programming, frontend and backend development, HTML, CSS, XML and interface design."
+      }
+    },
+    {
+      "id": "ads",
+      "visible": true,
+      "status": "completed",
+      "period": { "es": "2023", "pt": "2023", "en": "2023" },
+      "title": {
+        "es": "Análisis y Desarrollo de Sistemas",
+        "pt": "Análise e Desenvolvimento de Sistemas",
+        "en": "Systems Analysis and Development"
+      },
+      "institution": { "es": "UNIFACS · Brasil", "pt": "UNIFACS · Brasil", "en": "UNIFACS · Brazil" },
+      "description": {
+        "es": "Titulación superior finalizada en diciembre de 2023: sistemas de información, programación, bases de datos SQL y modelado de datos.",
+        "pt": "Graduação concluída em dezembro de 2023: sistemas de informação, programação, bancos de dados SQL e modelagem de dados.",
+        "en": "Degree completed in December 2023: information systems, programming, SQL databases and data modelling."
+      }
+    }
+  ],
+  "future": [
+    {
+      "id": "ejemplo-certificacion",
+      "visible": false,
+      "title": { "es": "Curso o certificación (ejemplo)", "pt": "Curso ou certificação (exemplo)", "en": "Course or certification (example)" },
+      "institution": { "es": "Institución", "pt": "Instituição", "en": "Institution" },
+      "period": { "es": "Año", "pt": "Ano", "en": "Year" }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+node_modules
+dist
+.env.local
+*.log
+# Material de origem local (capturas originais SEM difuminar e script com caminhos do computador): nunca publicar
+_fonte/

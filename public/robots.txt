@@ -1,0 +1,6 @@
+# Pede aos buscadores que NÃO indexem este site. Isto NÃO torna o site privado:
+# qualquer pessoa com o link pode abrir. Para permitir a indexação, troque por:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "focco",
+    "visible": true,
+    "company": "Focco Distribuidora",
+    "location": { "es": "Irecê, Bahía, Brasil", "pt": "Irecê, Bahia, Brasil", "en": "Irecê, Bahia, Brazil" },
+    "role": {
+      "es": "Analista de Datos y Business Intelligence (BI)",
+      "pt": "Analista de Dados e Business Intelligence (BI)",
+      "en": "Data & Business Intelligence (BI) Analyst"
+    },
+    "period": { "es": "02/2023 – 09/2026", "pt": "02/2023 – 09/2026", "en": "02/2023 – 09/2026" },
+    "showDuration": true,
+    "bullets": [
+      {
+        "es": "Desarrollo de cuadros de mando en Power BI para las áreas comercial, logística (flota), finanzas y recursos humanos, incluyendo análisis de impagos, devoluciones y rendimiento empresarial.",
+        "pt": "Desenvolvimento de dashboards em Power BI para as áreas comercial, logística (frota), finanças e recursos humanos, incluindo análise de inadimplência, devoluções e desempenho empresarial.",
+        "en": "Built Power BI dashboards for the commercial, logistics (fleet), finance and human resources areas, including analysis of overdue payments, returns and business performance."
+      },
+      {
+        "es": "Creación de modelos de datos, indicadores KPI y medidas DAX para indicadores, comparativas temporales y seguimiento de objetivos.",
+        "pt": "Criação de modelos de dados, indicadores KPI e medidas DAX para indicadores, comparativos temporais e acompanhamento de metas.",
+        "en": "Created data models, KPIs and DAX measures for indicators, time comparisons and goal tracking."
+      },
+      {
+        "es": "Extracción, transformación e integración de datos con SQL, Oracle, el ERP WinThor y procesos ETL (Power Query).",
+        "pt": "Extração, transformação e integração de dados com SQL, Oracle, o ERP WinThor e processos ETL (Power Query).",
+        "en": "Extracted, transformed and integrated data using SQL, Oracle, the WinThor ERP and ETL processes (Power Query)."
+      },
+      {
+        "es": "Desarrollo de una solución automatizada en Python para identificar clientes con pagos vencidos y enviar recordatorios de cobro por WhatsApp.",
+        "pt": "Desenvolvimento de uma solução automatizada em Python para identificar clientes com pagamentos vencidos e enviar lembretes de cobrança por WhatsApp.",
+        "en": "Developed an automated Python solution to identify customers with overdue payments and send payment reminders via WhatsApp."
+      },
+      {
+        "es": "Automatización de informes y procesos empresariales con Python, Excel avanzado y VBA.",
+        "pt": "Automação de relatórios e processos empresariais com Python, Excel avançado e VBA.",
+        "en": "Automated reports and business processes with Python, advanced Excel and VBA."
+      },
+      {
+        "es": "Análisis de tendencias comerciales y optimización de procesos para distintos departamentos.",
+        "pt": "Análise de tendências comerciais e otimização de processos para diferentes departamentos.",
+        "en": "Analysed commercial trends and optimised processes for different departments."
+      },
+      {
+        "es": "Uso de ChatGPT, Claude y Gemini como apoyo a tareas de datos y elaboración de informes.",
+        "pt": "Uso de ChatGPT, Claude e Gemini como apoio a tarefas de dados e elaboração de relatórios.",
+        "en": "Used ChatGPT, Claude and Gemini to support data tasks and report writing."
+      }
+    ],
+    "tech": ["Power BI", "DAX", "SQL", "Oracle", "ETL", "Power Query", "Python", "Excel", "VBA", "WinThor"]
+  }
+]

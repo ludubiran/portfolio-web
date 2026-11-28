@@ -1,0 +1,48 @@
+{
+  "_ayuda": "Enlaces de contacto. Si 'url' está vacío, el enlace se oculta. Para añadir otro: copia un bloque y cambia id, label y url. 'icon' puede ser: mail, linkedin, github, globe, link.",
+  "links": [
+    {
+      "id": "email",
+      "icon": "mail",
+      "label": { "es": "Correo electrónico", "pt": "E-mail", "en": "Email" },
+      "display": "dubiranluucas@gmail.com",
+      "url": "mailto:dubiranluucas@gmail.com",
+      "primary": true
+    },
+    {
+      "id": "linkedin",
+      "icon": "linkedin",
+      "label": { "es": "LinkedIn", "pt": "LinkedIn", "en": "LinkedIn" },
+      "display": "lucas-martins-180426220",
+      "url": "https://www.linkedin.com/in/lucas-martins-180426220/",
+      "primary": true
+    },
+    {
+      "id": "github",
+      "icon": "github",
+      "label": { "es": "GitHub", "pt": "GitHub", "en": "GitHub" },
+      "display": "",
+      "url": ""
+    },
+    {
+      "id": "dubqia",
+      "icon": "globe",
+      "label": { "es": "Sitio de DubQIA", "pt": "Site do DubQIA", "en": "DubQIA website" },
+      "display": "dubqia.com.br",
+      "url": "https://dubqia.com.br",
+      "primary": true
+    },
+    {
+      "id": "dubqia-mail",
+      "icon": "mail",
+      "label": { "es": "Correo de DubQIA", "pt": "E-mail do DubQIA", "en": "DubQIA email" },
+      "display": "dubqia.empresa@gmail.com",
+      "url": "mailto:dubqia.empresa@gmail.com"
+    }
+  ],
+  "mailSubject": {
+    "es": "Contacto desde tu portafolio",
+    "pt": "Contato pelo seu portfólio",
+    "en": "Contact from your portfolio"
+  }
+}
