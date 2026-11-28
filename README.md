@@ -38,12 +38,12 @@ pnpm preview      # abre o build de produção em http://localhost:4173
    git add .
    git commit -m "Portfólio: primeira versão"
    git branch -M main
-   git remote add origin https://github.com/SEU-USUARIO/portfolio.git
+   git remote add origin https://github.com/SEU-USUARIO/portfolio-web.git
    git push -u origin main
    ```
 2. No GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. O workflow `.github/workflows/deploy.yml` roda a cada `push` na `main` e publica em
-   `https://SEU-USUARIO.github.io/portfolio/`.
+   `https://SEU-USUARIO.github.io/portfolio-web/`.
 4. Se o repositório se chamar `SEU-USUARIO.github.io`, o site fica na raiz: em `deploy.yml`, troque `VITE_BASE` por `/`.
 
 O site usa rotas com `#` (por exemplo `#/p/dubqia`), por isso não depende de configuração de servidor e não dá erro 404 ao recarregar.
